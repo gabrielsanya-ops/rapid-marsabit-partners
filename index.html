@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAPID+ partners</title>
+<style>
+  /* Same pattern as the partner marquee on rhinoarkhq.org: label, edge fades, fixed logo slots,
+     logos in full colour, pause on hover, about 3 s per logo. */
+  html, body { margin:0; background:#fff; overflow:hidden; font-family:"Helvetica Neue", Arial, sans-serif; }
+  .strip { border-top:1px solid #E5E7EB; border-bottom:1px solid #E5E7EB; padding:20px 0; }
+  .label { margin:0 0 12px; text-align:center; font-size:12px; font-weight:700; letter-spacing:.18em;
+           text-transform:uppercase; color:#0A2F5C; }
+  .marquee { position:relative; overflow:hidden; }
+  .fade { position:absolute; top:0; bottom:0; width:80px; z-index:2; pointer-events:none; }
+  .fade.l { left:0; background:linear-gradient(to right,#fff,rgba(255,255,255,0)); }
+  .fade.r { right:0; background:linear-gradient(to left,#fff,rgba(255,255,255,0)); }
+  ul { display:flex; width:max-content; align-items:center; gap:48px; margin:0; padding:0 24px; list-style:none;
+       animation:scroll 61s linear infinite; }
+  .marquee:hover ul { animation-play-state:paused; }
+  li { flex-shrink:0; }
+  .slot { position:relative; display:flex; align-items:center; justify-content:center; width:144px; height:64px; }
+  .slot.wide { width:230px; }
+  .slot img { max-height:56px; max-width:100%; width:auto; object-fit:contain; transition:transform .2s; }
+  .word { font-family:Georgia,"Times New Roman",serif; font-variant:small-caps; font-size:18px; letter-spacing:.05em;
+          color:#1F2937; white-space:nowrap; }
+  .slot:hover img { transform:scale(1.06); }
+  .slot::after { content:attr(data-name); position:absolute; left:50%; top:100%; transform:translate(-50%,2px);
+                 background:#0A2F5C; color:#fff; font-size:12px; font-weight:600; padding:3px 8px; border-radius:4px;
+                 white-space:nowrap; opacity:0; pointer-events:none; transition:opacity .15s; z-index:3; }
+  .slot:hover::after { opacity:1; }
+  @keyframes scroll { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @media (max-width:640px) { .slot { width:120px; height:56px; } .slot img { max-height:48px; } ul { gap:32px; }
+                              .fade { width:48px; } }
+  @media (prefers-reduced-motion: reduce) { ul { animation:none; flex-wrap:wrap; width:auto; justify-content:center; }
+                                            li:nth-child(n+20) { display:none; } .fade { display:none; } }
+</style>
+</head>
+<body>
+<div class="strip" role="region" aria-label="RAPID+ consortium and partners">
+  <p class="label">RAPID+ consortium and partners</p>
+  <div class="marquee">
+    <div class="fade l"></div><div class="fade r"></div>
+    <ul>
+      <li><span class="slot wide" title="Millennium Water Alliance (consortium lead)" data-name="Millennium Water Alliance (consortium lead)"><span class="word">Millennium Water Alliance</span></span></li>
+      <li><span class="slot" title="CARE" data-name="CARE"><img src="logos/care.png" alt="CARE"></span></li>
+      <li><span class="slot" title="World Vision" data-name="World Vision"><img src="logos/world-vision.png" alt="World Vision"></span></li>
+      <li><span class="slot" title="Catholic Relief Services (CRS)" data-name="Catholic Relief Services (CRS)"><img src="logos/catholic-relief-services-crs.png" alt="Catholic Relief Services (CRS)"></span></li>
+      <li><span class="slot" title="Food for the Hungry" data-name="Food for the Hungry"><img src="logos/food-for-the-hungry.png" alt="Food for the Hungry"></span></li>
+      <li><span class="slot" title="Turkana County Government" data-name="Turkana County Government"><img src="logos/turkana-county-government.png" alt="Turkana County Government"></span></li>
+      <li><span class="slot" title="Marsabit County Government" data-name="Marsabit County Government"><img src="logos/marsabit-county-government.png" alt="Marsabit County Government"></span></li>
+      <li><span class="slot" title="Garissa County Government" data-name="Garissa County Government"><img src="logos/garissa-county-government.png" alt="Garissa County Government"></span></li>
+      <li><span class="slot" title="Isiolo County Government" data-name="Isiolo County Government"><img src="logos/isiolo-county-government.png" alt="Isiolo County Government"></span></li>
+      <li><span class="slot" title="Wajir County Government" data-name="Wajir County Government"><img src="logos/wajir-county-government.png" alt="Wajir County Government"></span></li>
+      <li><span class="slot" title="Aqua Clara" data-name="Aqua Clara"><img src="logos/aqua-clara.png" alt="Aqua Clara"></span></li>
+      <li><span class="slot" title="Maji Milele" data-name="Maji Milele"><img src="logos/maji-milele.png" alt="Maji Milele"></span></li>
+      <li><span class="slot" title="Acacia Water" data-name="Acacia Water"><img src="logos/acacia-water.png" alt="Acacia Water"></span></li>
+      <li><span class="slot" title="Global Communities" data-name="Global Communities"><img src="logos/global-communities.png" alt="Global Communities"></span></li>
+      <li><span class="slot" title="Davis &amp; Shirtliff" data-name="Davis &amp; Shirtliff"><img src="logos/davis-shirtliff.png" alt="Davis &amp; Shirtliff"></span></li>
+      <li><span class="slot" title="Epicenter Africa" data-name="Epicenter Africa"><img src="logos/epicenter-africa.png" alt="Epicenter Africa"></span></li>
+      <li><span class="slot" title="Virridy" data-name="Virridy"><img src="logos/virridy.png" alt="Virridy"></span></li>
+      <li><span class="slot" title="SolarGen" data-name="SolarGen"><img src="logos/solargen.png" alt="SolarGen"></span></li>
+      <li><span class="slot" title="Boreal Light (WaterKiosk, Winture)" data-name="Boreal Light (WaterKiosk, Winture)"><img src="logos/boreal-light-waterkiosk-winture.png" alt="Boreal Light (WaterKiosk, Winture)"></span></li>
+      <li><span class="slot wide" title="Millennium Water Alliance (consortium lead)" data-name="Millennium Water Alliance (consortium lead)" aria-hidden="true"><span class="word">Millennium Water Alliance</span></span></li>
+      <li><span class="slot" title="CARE" data-name="CARE" aria-hidden="true"><img src="logos/care.png" alt=""></span></li>
+      <li><span class="slot" title="World Vision" data-name="World Vision" aria-hidden="true"><img src="logos/world-vision.png" alt=""></span></li>
+      <li><span class="slot" title="Catholic Relief Services (CRS)" data-name="Catholic Relief Services (CRS)" aria-hidden="true"><img src="logos/catholic-relief-services-crs.png" alt=""></span></li>
+      <li><span class="slot" title="Food for the Hungry" data-name="Food for the Hungry" aria-hidden="true"><img src="logos/food-for-the-hungry.png" alt=""></span></li>
+      <li><span class="slot" title="Turkana County Government" data-name="Turkana County Government" aria-hidden="true"><img src="logos/turkana-county-government.png" alt=""></span></li>
+      <li><span class="slot" title="Marsabit County Government" data-name="Marsabit County Government" aria-hidden="true"><img src="logos/marsabit-county-government.png" alt=""></span></li>
+      <li><span class="slot" title="Garissa County Government" data-name="Garissa County Government" aria-hidden="true"><img src="logos/garissa-county-government.png" alt=""></span></li>
+      <li><span class="slot" title="Isiolo County Government" data-name="Isiolo County Government" aria-hidden="true"><img src="logos/isiolo-county-government.png" alt=""></span></li>
+      <li><span class="slot" title="Wajir County Government" data-name="Wajir County Government" aria-hidden="true"><img src="logos/wajir-county-government.png" alt=""></span></li>
+      <li><span class="slot" title="Aqua Clara" data-name="Aqua Clara" aria-hidden="true"><img src="logos/aqua-clara.png" alt=""></span></li>
+      <li><span class="slot" title="Maji Milele" data-name="Maji Milele" aria-hidden="true"><img src="logos/maji-milele.png" alt=""></span></li>
+      <li><span class="slot" title="Acacia Water" data-name="Acacia Water" aria-hidden="true"><img src="logos/acacia-water.png" alt=""></span></li>
+      <li><span class="slot" title="Global Communities" data-name="Global Communities" aria-hidden="true"><img src="logos/global-communities.png" alt=""></span></li>
+      <li><span class="slot" title="Davis &amp; Shirtliff" data-name="Davis &amp; Shirtliff" aria-hidden="true"><img src="logos/davis-shirtliff.png" alt=""></span></li>
+      <li><span class="slot" title="Epicenter Africa" data-name="Epicenter Africa" aria-hidden="true"><img src="logos/epicenter-africa.png" alt=""></span></li>
+      <li><span class="slot" title="Virridy" data-name="Virridy" aria-hidden="true"><img src="logos/virridy.png" alt=""></span></li>
+      <li><span class="slot" title="SolarGen" data-name="SolarGen" aria-hidden="true"><img src="logos/solargen.png" alt=""></span></li>
+      <li><span class="slot" title="Boreal Light (WaterKiosk, Winture)" data-name="Boreal Light (WaterKiosk, Winture)" aria-hidden="true"><img src="logos/boreal-light-waterkiosk-winture.png" alt=""></span></li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
